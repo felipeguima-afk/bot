@@ -1,0 +1,23 @@
+TICKETBOT V2 BY DIAZ — CONFIGURAÇÃO
+
+1. Extraia o ZIP inteiro para uma pasta privada.
+2. Instale o Python 3.10 ou superior: https://www.python.org/downloads/
+   No Windows, marque a opção Add Python to PATH.
+3. O arquivo .env contém o token fornecido. Como ele foi compartilhado no chat,
+   recomendamos redefini-lo em https://discord.com/developers/applications
+   > sua aplicação > Bot > Reset Token. Substitua o valor DISCORD_TOKEN no .env.
+   Nunca compartilhe esse arquivo ou o ZIP que o contém.
+4. No Developer Portal > Bot, habilite SERVER MEMBERS INTENT e MESSAGE CONTENT INTENT.
+5. Convide o bot (se permitido pelas configurações da aplicação):
+   https://discord.com/oauth2/authorize?client_id=1579284393728675923&permissions=268561424&scope=bot%20applications.commands
+6. Windows: abra INICIAR.bat. Linux/macOS: execute bash iniciar.sh.
+   O inicializador cria um ambiente virtual, instala as dependências e roda o bot.
+7. No Discord, com permissão de gerenciar servidor, execute /ticket setup,
+   depois /config para selecionar o cargo da equipe e canais de logs/transcripts.
+   No canal de atendimento, execute /ticket painel.
+8. Mantenha o processo aberto para que o bot fique online.
+
+Teste realizado: sintaxe Python e inicialização do banco local. Não foi realizado
+login no Discord nem teste de comandos reais. O funcionamento depende do token,
+intents, permissões e instalação das dependências. O sistema original de tickets
+foi preservado; não foi feita auditoria completa das funções ou permissões.
